@@ -49,8 +49,8 @@ export function PopularCategories({ onSelectCategory }: PopularCategoriesProps) 
                 KURIKULUM STANDAR INDUSTRI PERHOTELAN GLOBAL (BNSP &amp; ACCSTP)
               </span>
             </div>
-            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0D1E36]">
-              10 Jalur Karier &amp; Learning Path Hospitality
+            <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0D1E36] leading-tight">
+              Tentukan tujuan karier dan<br className="hidden sm:inline" /> pilih alur belajar yang sesuai.
             </h2>
           </div>
 
