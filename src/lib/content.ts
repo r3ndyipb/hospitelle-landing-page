@@ -56,6 +56,7 @@ export interface BootcampItem {
   accentColor: string;
   accentBg: string;
   highlights: string[];
+  image?: string;
 }
 
 export interface AlumniItem {
@@ -579,6 +580,7 @@ export const anvieoData = {
       mode: "Online Live + Role-Play On-Site",
       accentColor: "#10B981",
       accentBg: "bg-emerald-50 text-emerald-700 border-emerald-200",
+      image: "/hero-front-office.jpg",
       highlights: [
         "Opera PMS Cloud Certified",
         "VIP & Diplomatic Protocol",
@@ -597,6 +599,7 @@ export const anvieoData = {
       mode: "Intensive Live + Interview Prep",
       accentColor: "#F59E0B",
       accentBg: "bg-amber-50 text-amber-700 border-amber-200",
+      image: "/hero-hospitality-bg.jpg",
       highlights: [
         "STCW Safety Familiarization",
         "Maritime English Interview",
@@ -615,6 +618,7 @@ export const anvieoData = {
       mode: "Live Demo + Kitchen Portofolio",
       accentColor: "#06B6D4",
       accentBg: "bg-cyan-50 text-cyan-700 border-cyan-200",
+      image: "/hero-fb-chef.jpg",
       highlights: [
         "Sertifikasi HACCP Food Safety",
         "Menu Costing & Food Waste",
@@ -633,6 +637,7 @@ export const anvieoData = {
       mode: "Live Strategy + Real Case Study",
       accentColor: "#A855F7",
       accentBg: "bg-purple-50 text-purple-700 border-purple-200",
+      image: "/hero-barista-cafe.jpg",
       highlights: [
         "RevPAR & ADR Maximization",
         "OTA Channel Manager Mastery",
