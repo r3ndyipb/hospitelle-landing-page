@@ -23,11 +23,15 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "ANVIEO Academy — Akademi Multidisiplin Berstandar Industri",
+  title: "Hospitelle — Akademi & Pelatihan Perhotelan Standar Bintang Lima",
   description:
-    "Platform pembelajaran online berbasis proyek riil dengan kurikulum standar industri dunia (IEEE & CFA), evaluasi reviewer < 12 jam, dan penyerapan kerja korporasi terverifikasi.",
+    "Platform akselerasi karier perhotelan dan kapal pesiar berstandar industri bintang 5 global (BNSP & ACCSTP) dengan mentoring 1-on-1 praktisi senior.",
   icons: {
-    icon: "/logo-dark.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/hospitelle-icon.png", type: "image/png" },
+    ],
+    apple: "/apple-icon.png",
   },
 };
 
