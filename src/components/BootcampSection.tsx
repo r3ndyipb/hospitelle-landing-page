@@ -10,7 +10,6 @@ import {
   ChevronLeft,
   ChevronRight,
   Award,
-  Sparkles,
 } from "lucide-react";
 import { anvieoData, BootcampItem } from "@/lib/content";
 
@@ -84,10 +83,6 @@ export function BootcampSection({ onSelectBootcamp }: BootcampSectionProps) {
               <ShieldCheck className="w-4 h-4 text-emerald-600" />
               <span>SLA Review &lt;12 Jam</span>
             </span>
-            <div className="hidden sm:flex items-center gap-1.5 text-xs font-bold text-[#0D1E36] bg-[#FBF8F4] px-3.5 py-2 rounded-full border border-[#EAE6DF]">
-              <Sparkles className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />
-              <span>Garansi Interview 100%</span>
-            </div>
           </div>
         </div>
 
