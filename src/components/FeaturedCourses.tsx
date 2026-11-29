@@ -40,9 +40,6 @@ export function FeaturedCourses({ onSelectCourse }: FeaturedCoursesProps) {
           </div>
 
           <div className="flex items-center gap-3">
-            <span className="hidden sm:inline-flex text-xs font-bold text-[#1E5086] bg-[#EBF2F8] px-3.5 py-1.5 rounded-full border border-[#D5E3EF] shrink-0">
-              Standar Bintang 5 · Praktik Industri
-            </span>
             <a
               href="#learning-paths"
               className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1E5086] hover:text-[#0D1E36] transition shrink-0"
